@@ -18,7 +18,7 @@
 
 This repository hosts the source code for my personal engineering portfolio deployed live at **[portfolio-virid-omega-5v2432jbg2.vercel.app](https://portfolio-virid-omega-5v2432jbg2.vercel.app/)**.
 
-It details my engineering background, production track record, systems architecture projects, verified industry selections, and cloud roadmaps.
+It details my engineering background, production track record, systems architecture projects, and cloud roadmaps.
 
 ---
 

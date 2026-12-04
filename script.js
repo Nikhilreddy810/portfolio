@@ -238,28 +238,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Offer letter triggers
-  const viewAxleroBtn = document.getElementById('viewAxleroOfferBtn');
-  if (viewAxleroBtn) {
-    viewAxleroBtn.addEventListener('click', () => {
-      openModalDocument('axlero_offer.pdf', 'Axlero_Offer_Letter_Nikhil_Reddy.pdf', '// VERIFIED SELECTION: AXLERO', 'Axlero_Offer_Letter_Nikhil_Reddy.pdf');
-    });
-  }
-
-  const viewInfotactBtn = document.getElementById('viewInfotactOfferBtn');
-  if (viewInfotactBtn) {
-    viewInfotactBtn.addEventListener('click', () => {
-      openModalDocument('infotact_offer.pdf', 'Infotact_Offer_Letter_Nikhil_Reddy.pdf', '// VERIFIED SELECTION: INFOTACT', 'Infotact_Offer_Letter_Nikhil_Reddy.pdf');
-    });
-  }
-
-  const viewAxonbloomOfferBtn = document.getElementById('viewAxonbloomOfferBtn');
-  if (viewAxonbloomOfferBtn) {
-    viewAxonbloomOfferBtn.addEventListener('click', () => {
-      openModalDocument('axonbloom_offer.pdf', 'Axonbloom_Offer_Letter_Nikhil_Reddy.pdf', '// VERIFIED SELECTION: AXONBLOOM TALENT', 'Axonbloom_Offer_Letter_Nikhil_Reddy.pdf');
-    });
-  }
-
   if (closeDocModalBtn) closeDocModalBtn.addEventListener('click', closeModalDocument);
   if (modalBackdrop) modalBackdrop.addEventListener('click', closeModalDocument);
   window.addEventListener('keydown', (e) => {
