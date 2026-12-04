@@ -255,115 +255,6 @@
           </p>
         </div>
       </div>
-
-      <!-- Animated Code → Test → Ship Workflow Schematic -->
-      <div class="summary-schematic-wrap" style="margin-top: 2.5rem; display: flex; justify-content: center;">
-        <div class="schematic-card" id="schematicCard" style="max-width: 600px; width: 100%;">
-          <div class="schematic-ambient-glow" aria-hidden="true"></div>
-
-          <!-- Schematic Header -->
-          <div class="schematic-header">
-            <div class="schematic-dots">
-              <span class="dot red"></span>
-              <span class="dot yellow"></span>
-              <span class="dot green"></span>
-            </div>
-            <div class="schematic-title">
-              <span class="schematic-mono-label">PIPELINE SCHEMATIC</span>
-              <span class="schematic-tag">AUTOMATED CI/CD</span>
-            </div>
-            <div class="schematic-branch">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="6" y1="3" x2="6" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg>
-              <span>main</span>
-            </div>
-          </div>
-
-          <!-- Pipeline Stages: Code -> Test -> Ship -->
-          <div class="schematic-stages">
-            
-            <!-- STAGE 1: CODE -->
-            <div class="stage-node stage-code">
-              <div class="stage-badge">01 // CODE</div>
-              <div class="stage-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-              </div>
-              <div class="stage-info">
-                <div class="stage-title">Java 21 &amp; Spring Boot 3</div>
-                <div class="stage-desc">REST APIs • Clean Architecture</div>
-              </div>
-              <div class="stage-status status-pass">
-                <span class="status-dot"></span>
-                <span>Committed</span>
-              </div>
-            </div>
-
-            <!-- Animated Connector 1 -->
-            <div class="stage-connector">
-              <div class="connector-line">
-                <span class="connector-pulse"></span>
-              </div>
-              <div class="connector-arrow">➔</div>
-            </div>
-
-            <!-- STAGE 2: TEST -->
-            <div class="stage-node stage-test">
-              <div class="stage-badge">02 // TEST</div>
-              <div class="stage-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              </div>
-              <div class="stage-info">
-                <div class="stage-title">Quality Gates &amp; Audit</div>
-                <div class="stage-desc">JUnit 5 • SonarQube • Trivy</div>
-              </div>
-              <div class="stage-status status-pass">
-                <span class="status-dot"></span>
-                <span>Passed 100%</span>
-              </div>
-            </div>
-
-            <!-- Animated Connector 2 -->
-            <div class="stage-connector">
-              <div class="connector-line">
-                <span class="connector-pulse pulse-delay"></span>
-              </div>
-              <div class="connector-arrow">➔</div>
-            </div>
-
-            <!-- STAGE 3: SHIP -->
-            <div class="stage-node stage-ship">
-              <div class="stage-badge">03 // SHIP</div>
-              <div class="stage-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>
-              </div>
-              <div class="stage-info">
-                <div class="stage-title">Cloud GitOps Deployment</div>
-                <div class="stage-desc">Docker • Helm 3 • Argo CD</div>
-              </div>
-              <div class="stage-status status-live">
-                <span class="status-dot pulse"></span>
-                <span>Deployed Live</span>
-              </div>
-            </div>
-
-          </div>
-
-          <!-- Schematic Bottom Bar with Mini Author & Invariants -->
-          <div class="schematic-footer">
-            <div class="schematic-author-mini">
-              <img src="profile.png" alt="Nikhil Reddy" class="schematic-avatar" />
-              <span class="schematic-author-name">Nikhil Reddy</span>
-            </div>
-            <div class="schematic-meta-pill">
-              <span class="pill-indicator-dot lime"></span>
-              <span>Zero-Downtime GitOps</span>
-            </div>
-            <div class="schematic-meta-pill">
-              <span class="pill-indicator-dot"></span>
-              <span>Autonomous SRE</span>
-            </div>
-          </div>
-        </div>
-      </div>
     </section>
 
     <!-- ========================================================
@@ -522,7 +413,29 @@
         <!-- PROJECT CARD 1: KubeHeal -->
         <div class="ubaida-project-card project-item" data-category="devops">
           <div class="ubaida-project-img-wrap">
-            <img src="kubeheal_card.jpg" alt="KubeHeal SRE Operator" class="ubaida-project-img" />
+            <div class="project-visual-preview" aria-label="KubeHeal Architecture Flow">
+              <div class="pv-top-bar">
+                <span class="pv-tag">OPERATOR • K8S HTTP/2</span>
+                <span class="pv-status"><span class="pv-dot"></span>CLOSED-LOOP SRE</span>
+              </div>
+              <div class="pv-flow-row">
+                <div class="pv-node">
+                  <span class="pv-node-kicker">STREAM</span>
+                  <span class="pv-node-title">watch.Watch</span>
+                </div>
+                <span class="pv-arrow">→</span>
+                <div class="pv-node pv-node-accent">
+                  <span class="pv-node-kicker">FORENSICS</span>
+                  <span class="pv-node-title">Exit 137 Triage</span>
+                </div>
+                <span class="pv-arrow">→</span>
+                <div class="pv-node">
+                  <span class="pv-node-kicker">GITOPS</span>
+                  <span class="pv-node-title">Argo CD Heal</span>
+                </div>
+              </div>
+              <div class="pv-cmd-bar">$ helm install kubeheal ./helm -n kubeheal-system</div>
+            </div>
             <div class="ubaida-project-overlay">
               <button class="ubaida-preview-btn" onclick="openExpModal('kubehealModal')">
                 <span>View Architecture</span>
@@ -548,7 +461,29 @@
         <!-- PROJECT CARD 2: Flight Booking -->
         <div class="ubaida-project-card project-item" data-category="microservices">
           <div class="ubaida-project-img-wrap">
-            <img src="flight_card.jpg" alt="Flight Booking Architecture" class="ubaida-project-img" />
+            <div class="project-visual-preview" aria-label="Flight Booking Architecture Flow">
+              <div class="pv-top-bar">
+                <span class="pv-tag">4 SERVICES • DISTRIBUTED</span>
+                <span class="pv-status"><span class="pv-dot"></span>ZERO OVERBOOK</span>
+              </div>
+              <div class="pv-flow-row">
+                <div class="pv-node pv-node-accent">
+                  <span class="pv-node-kicker">LOCKING</span>
+                  <span class="pv-node-title">PESSIMISTIC_WRITE</span>
+                </div>
+                <span class="pv-arrow">→</span>
+                <div class="pv-node">
+                  <span class="pv-node-kicker">EVENTS</span>
+                  <span class="pv-node-title">Kafka 4-Part</span>
+                </div>
+                <span class="pv-arrow">→</span>
+                <div class="pv-node">
+                  <span class="pv-node-kicker">AWS IAC</span>
+                  <span class="pv-node-title">Terraform VPC</span>
+                </div>
+              </div>
+              <div class="pv-cmd-bar">$ docker compose up -d --scale booking-service=3</div>
+            </div>
             <div class="ubaida-project-overlay">
               <button class="ubaida-preview-btn" onclick="openExpModal('flightModal')">
                 <span>View Architecture</span>
@@ -574,7 +509,29 @@
         <!-- PROJECT CARD 3: User Management System -->
         <div class="ubaida-project-card project-item" data-category="backend">
           <div class="ubaida-project-img-wrap">
-            <img src="user_card.jpg" alt="User Management Security" class="ubaida-project-img" />
+            <div class="project-visual-preview" aria-label="User Management Architecture Flow">
+              <div class="pv-top-bar">
+                <span class="pv-tag">IDENTITY API • IAM</span>
+                <span class="pv-status"><span class="pv-dot"></span>RFC-7807 REST</span>
+              </div>
+              <div class="pv-flow-row">
+                <div class="pv-node">
+                  <span class="pv-node-kicker">FILTER</span>
+                  <span class="pv-node-title">Spring Sec 6</span>
+                </div>
+                <span class="pv-arrow">→</span>
+                <div class="pv-node pv-node-accent">
+                  <span class="pv-node-kicker">AUTH</span>
+                  <span class="pv-node-title">JWT &amp; RBAC</span>
+                </div>
+                <span class="pv-arrow">→</span>
+                <div class="pv-node">
+                  <span class="pv-node-kicker">SCHEMA</span>
+                  <span class="pv-node-title">MySQL 6-Table</span>
+                </div>
+              </div>
+              <div class="pv-cmd-bar">$ mvn spring-boot:run -Dspring-boot.run.profiles=prod</div>
+            </div>
             <div class="ubaida-project-overlay">
               <button class="ubaida-preview-btn" onclick="openExpModal('userModal')">
                 <span>View Architecture</span>
@@ -601,7 +558,7 @@
 
       <!-- KubeHeal Modal -->
       <div class="exp-modal-backdrop" id="kubehealModal" onclick="closeExpModalOnBackdrop(event, 'kubehealModal')">
-        <div class="exp-modal-card">
+        <div class="exp-modal-card exp-modal-wide">
           <div class="exp-modal-header">
             <div>
               <span class="modal-sub-tag">Cloud-Native Kubernetes Operator</span>
@@ -629,13 +586,19 @@
                 <span><strong>GitOps Delivery:</strong> Packaged via Helm 3 with least-privilege RBAC and reconciled continuously via Argo CD.</span>
               </li>
             </ul>
+            <div class="modal-arch-diagram-wrap">
+              <div class="modal-arch-label">// SYSTEM ARCHITECTURE BLUEPRINT</div>
+              <a href="kubeheal_card.jpg" target="_blank" rel="noopener noreferrer" title="Open full-size blueprint in new tab">
+                <img src="kubeheal_card.jpg" alt="KubeHeal System Architecture Diagram" class="modal-arch-img" />
+              </a>
+            </div>
           </div>
         </div>
       </div>
 
       <!-- Flight Booking Modal -->
       <div class="exp-modal-backdrop" id="flightModal" onclick="closeExpModalOnBackdrop(event, 'flightModal')">
-        <div class="exp-modal-card">
+        <div class="exp-modal-card exp-modal-wide">
           <div class="exp-modal-header">
             <div>
               <span class="modal-sub-tag">Distributed Microservices &amp; IaC</span>
@@ -663,13 +626,19 @@
                 <span><strong>High-Concurrency Protection:</strong> Enforced row-level pessimistic write locking (<code>PESSIMISTIC_WRITE</code>) and Redis idempotency to prevent seat overbooking.</span>
               </li>
             </ul>
+            <div class="modal-arch-diagram-wrap">
+              <div class="modal-arch-label">// SYSTEM ARCHITECTURE BLUEPRINT</div>
+              <a href="flight_card.jpg" target="_blank" rel="noopener noreferrer" title="Open full-size blueprint in new tab">
+                <img src="flight_card.jpg" alt="Flight Booking Architecture Diagram" class="modal-arch-img" />
+              </a>
+            </div>
           </div>
         </div>
       </div>
 
       <!-- User Management Modal -->
       <div class="exp-modal-backdrop" id="userModal" onclick="closeExpModalOnBackdrop(event, 'userModal')">
-        <div class="exp-modal-card">
+        <div class="exp-modal-card exp-modal-wide">
           <div class="exp-modal-header">
             <div>
               <span class="modal-sub-tag">Enterprise Identity API</span>
@@ -689,6 +658,12 @@
                 <span><strong>Relational Data Integrity:</strong> Designed a normalized 6-table schema with JPA bidirectional entity relationships and automated schema validation.</span>
               </li>
             </ul>
+            <div class="modal-arch-diagram-wrap">
+              <div class="modal-arch-label">// SYSTEM ARCHITECTURE BLUEPRINT</div>
+              <a href="user_card.jpg" target="_blank" rel="noopener noreferrer" title="Open full-size blueprint in new tab">
+                <img src="user_card.jpg" alt="User Management Architecture Diagram" class="modal-arch-img" />
+              </a>
+            </div>
           </div>
         </div>
       </div>
