@@ -46,9 +46,9 @@ It details my engineering background, production track record, systems architect
 
 ## 🎯 Currently Building & Active Focus
 
-* 🚀 **Cloud Container Infrastructure [SHIPPED / VERIFIED HANDS-ON]:** Verified production AWS container pipeline — Amazon ECR (`scanOnPush=true`), serverless AWS ECS (Fargate) with `awsvpc` & IAM roles, Amazon EKS multi-node orchestration, and AWS EFS multi-AZ persistent shared storage (`ReadWriteMany`).
-* 🛡️ **DevSecOps & Image Hardening:** Trivy container vulnerability scanning, SonarQube quality gates, and non-root Docker runtime policies.
-* 🤖 **Autonomous SRE & Observability:** Real-time Kubernetes event streaming (watch.Watch), automated failure triage, and Prometheus/Grafana monitoring.
+* ✅ **Kubernetes Operator & Cloud Containers [COMPLETED / SHIPPED]:** Built the autonomous **KubeHeal** SRE operator (`watch.Watch` event streaming, Exit 137 OOM forensics, Argo CD/Helm 3 rollbacks) alongside verified AWS container pipelines — Amazon ECR (`scanOnPush=true`), ECS (Fargate), EKS, and multi-AZ EFS (`ReadWriteMany`).
+* 🛡️ **DevSecOps & Pipeline Hardening [IN PROGRESS]:** Embedding **Trivy** container/filesystem CVE scanning, **SonarQube** static analysis gates, and non-root least-privilege Docker & Kubernetes runtime policies into CI/CD.
+* 🤖 **MLOps & AIOps Engineering [NEXT FOCUS — DEEP DIVE]:** Scaling into reproducible ML model packaging and Kubernetes inference serving (MLOps), paired with anomaly detection over observability streams and intelligent closed-loop auto-remediation (AIOps).
 
 ---
 

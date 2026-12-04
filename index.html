@@ -788,36 +788,49 @@
       <div class="section-intro">
         <span class="section-kicker">05 // ACTIVE EXPANSION</span>
         <h2 class="section-heading">Currently Building</h2>
-        <p class="section-lead">Actively transitioning and expanding from core backend engineering into cloud-native infrastructure, distributed messaging, and production observability.</p>
+        <p class="section-lead">Engineering progression from completed Kubernetes operators and AWS container infrastructure into active DevSecOps hardening and deep MLOps &amp; AIOps automation.</p>
       </div>
 
       <div class="roadmap-card">
                 <div class="roadmap-flow">
           
           <div class="roadmap-step">
-            <div class="step-badge shipped">SHIPPED / VERIFIED HANDS-ON</div>
-            <div class="step-title">Cloud Container Infrastructure</div>
+            <div class="step-badge shipped">COMPLETED / SHIPPED</div>
+            <div class="step-title">Kubernetes Operator &amp; Cloud Containers</div>
             <div class="step-desc">
-              Verified hands-on AWS container runtime architecture:
+              Shipped the autonomous <strong>KubeHeal</strong> Kubernetes SRE operator and verified AWS container runtime stack:
               <ul class="step-bullets">
-                <li><strong>Amazon ECR:</strong> Authenticated via IAM tokens, vulnerability scanning on push (<code>scanOnPush=true</code>), and automated image digest tagging.</li>
-                <li><strong>AWS ECS (Fargate):</strong> Serverless task definitions with <code>awsvpc</code> networking, <code>ecsTaskExecutionRole</code> IAM security, and CloudWatch log streaming without managing EC2 servers.</li>
-                <li><strong>Amazon EKS:</strong> Multi-node cluster orchestration pulling private images directly from ECR.</li>
-                <li><strong>AWS EFS:</strong> Multi-AZ persistent shared storage with EFS CSI Driver (ReadWriteMany — RWX) preventing EBS single-AZ multi-attach locks.</li>
+                <li><strong>KubeHeal Operator:</strong> Real-time Kube-APIServer <code>watch.Watch</code> event streaming, Exit 137 OOM forensics, automated RCA, and Argo CD / Helm 3 remediation.</li>
+                <li><strong>Amazon ECR &amp; ECS Fargate:</strong> IAM-authenticated registries (<code>scanOnPush=true</code>), serverless <code>awsvpc</code> tasks, and CloudWatch logging.</li>
+                <li><strong>Amazon EKS &amp; EFS:</strong> Multi-node cluster orchestration pulling private ECR images with EFS CSI (<code>ReadWriteMany</code>) shared storage.</li>
               </ul>
             </div>
           </div>
 
           <div class="roadmap-step">
-            <div class="step-badge">ACTIVE FOCUS</div>
-            <div class="step-title">DevSecOps &amp; Security Scanning</div>
-            <div class="step-desc">Embedding security directly into CI/CD pipelines — vulnerability scanning container images and filesystems with <strong>Trivy</strong>, static code analysis with <strong>SonarQube</strong>, and enforcing non-root least-privilege Docker runtime policies.</div>
+            <div class="step-badge">IN PROGRESS // ACTIVE FOCUS</div>
+            <div class="step-title">DevSecOps &amp; Pipeline Hardening</div>
+            <div class="step-desc">
+              Actively embedding automated security gates directly into CI/CD delivery workflows:
+              <ul class="step-bullets">
+                <li><strong>Image &amp; FS Scanning:</strong> Blocking critical CVEs in Dockerfiles and build artifacts via <strong>Trivy</strong> and GitHub Actions gates.</li>
+                <li><strong>Code Quality &amp; SAST:</strong> Automated static analysis and coverage enforcement through <strong>SonarQube</strong> pipelines.</li>
+                <li><strong>Runtime Least-Privilege:</strong> Enforcing non-root container UIDs, read-only root filesystems, and Kubernetes RBAC / NetworkPolicy isolation.</li>
+              </ul>
+            </div>
           </div>
 
           <div class="roadmap-step">
-            <div class="step-badge">CORE COMPETENCY</div>
-            <div class="step-title">Kubernetes SRE &amp; Observability</div>
-            <div class="step-desc">Hands-on cluster troubleshooting across 19 production failure scenarios (OOMKilled, PLEG, NetworkPolicy, GitOps drift) backed by <strong>Prometheus metrics</strong>, <strong>Grafana alerts</strong>, and autonomous self-healing operators.</div>
+            <div class="step-badge">NEXT FOCUS // DEEP DIVE</div>
+            <div class="step-title">MLOps &amp; AIOps Engineering</div>
+            <div class="step-desc">
+              Deepening expertise into production ML lifecycle automation and intelligent operations:
+              <ul class="step-bullets">
+                <li><strong>MLOps Pipelines:</strong> Reproducible model packaging, versioned artifact registries, and scalable inference serving on Kubernetes.</li>
+                <li><strong>AIOps Telemetry:</strong> Applying anomaly detection and log clustering over Prometheus/CloudWatch streams to predict pod failures early.</li>
+                <li><strong>Closed-Loop Remediation:</strong> Extending operator-driven self-healing with LLM-assisted root-cause triage and automated runbook execution.</li>
+              </ul>
+            </div>
           </div>
 
         </div>
